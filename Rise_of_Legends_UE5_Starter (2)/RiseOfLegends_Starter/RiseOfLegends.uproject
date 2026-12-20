@@ -1,0 +1,13 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "",
+  "Category": "Games",
+  "Description": "Rise of Legends - playable prototype starter",
+  "Modules": [
+    {
+      "Name": "RiseOfLegends",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
